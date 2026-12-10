@@ -1,0 +1,6 @@
+hotel_state*.json
+hotel_manager.log
+__pycache__/
+.ruff_cache/
+*.key
+.env
